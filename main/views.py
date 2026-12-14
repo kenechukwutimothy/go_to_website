@@ -9,7 +9,7 @@ from main.models import GenaralInfo, Services, Testimonial, FAQ, ContactFormLog,
 
 # Create your views here.
 def index(request):
-    general_info = GenaralInfo.objects.get()
+    general_info = GenaralInfo.objects.first()
     
     services = Services.objects.filter()
     
