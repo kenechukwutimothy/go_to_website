@@ -155,4 +155,3 @@ EMAIL_HOST_PASSWORD = os.environ.get('EMAIL_HOST_PASSWORD', '')
 
 # os.environ.get('EMAIL_HOST_PASSWORD') 
 
-# export EMAIL_HOST_PASSWORD='fmpfezsthmrwbqjb' suppose to be in the venv destination
